@@ -80,8 +80,8 @@ const DETAIL_DATA: Record<string, { specs: string; description: string; highligh
 };
 
 // ── API Config ─────────────────────────────────────────────────────────────
-const API_BASE   = "https://www.backmarket.com/ws/";
-const AUTH_TOKEN = "MTcwZmMyNWUyNjBjYTdlMDllZjg4YzpCTVQtY2IyN2ZkMDg5MmNlYzQ0OTE2ZTMxZjFlNzQ4ZDJkMzVkMjA4NGYzMw==";
+const API_BASE   = import.meta.env.VITE_API_BASE ?? "https://www.backmarket.com/ws/";
+const AUTH_TOKEN = import.meta.env.VITE_AUTH_TOKEN ?? "";
 const PAGE_SIZE  = 20;
 
 // ── Category Configuration ─────────────────────────────────────────────────
